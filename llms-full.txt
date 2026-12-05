@@ -50,8 +50,6 @@ git clone --depth 1 --branch v1.0.0 https://github.com/846652073ab-eng/dsh-hook-
 
 ---
 
-# dsh-hook-dualdomain
-
 给 DSH Desktop（cordis 插件体系）用的 bundle 插件：把一份规则集渲染成带版本标记的文本块，追加到 system prompt 尾部；同时挂 `system-prompt/assemble` 钩子，每次真实装配就记一次数、记一次形状。两块证据对得上，才算这套规则在这台机器上生效了。
 
 > 动机很具体：往上下文里写规则这件事，**失败是静默的**。文件写对了、配置也没报错，但宿主的装配形状一变（对象 / 数组 / 纯字符串），注入就可能整段没进去，而你从日志上看不出任何异常。所以要有第二个域来证明第一个域。
