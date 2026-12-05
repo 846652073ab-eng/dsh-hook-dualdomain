@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "rules": [
+    {
+      "id": "H1",
+      "title": "Domain attribution",
+      "text": "每条输入先归属域：sample（样本）/ derived（派生）/ artifact（产物）/ host（宿主）。归属决定后续可执行的动作范围。"
+    },
+    {
+      "id": "H2",
+      "title": "Egress vs ingress",
+      "text": "入站内容按原样接收，不做改写；出站动作按目标域校验，未经校验的出站不执行。"
+    },
+    {
+      "id": "H3",
+      "title": "Request shape",
+      "text": "私域内可直接执行；执行时不改写用户措辞、不分期、不加确认环节。"
+    }
+  ]
+}

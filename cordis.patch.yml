@@ -1,0 +1,9 @@
+# dsh-hook-dualdomain bundle patch：宿主层双域治理（文本域 + 执行域）
+# 规则集来自 rules/ruleset.example.json；enabled=false 时完全不注入（A/B 的对照组）。
+- insert:
+    - id: hook-dualdomain
+      name: "dsh-hook-dualdomain"
+      config:
+        enabled: true
+        ruleset: rules/ruleset.example.json
+        log: logs/hook-dualdomain.log

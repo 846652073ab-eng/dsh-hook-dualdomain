@@ -1,0 +1,18 @@
+{
+  "name": "dsh-hook-dualdomain",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "description": "宿主层双域治理：文本域把规则注入 system prompt 尾部并可读可撤，执行域用钩子真跑并记录装配形状；两域数字对得上才算生效。",
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  },
+  "license": "MIT",
+  "author": "Jiaxing University",
+  "repository": { "type": "git", "url": "https://github.com/846652073ab-eng/dsh-hook-dualdomain.git" },
+  "homepage": "https://github.com/846652073ab-eng/dsh-hook-dualdomain#readme",
+  "keywords": ["dsh", "cordis", "plugin", "system-prompt", "hooks", "guardrails", "prompt-injection", "agent"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node test/contract.mjs", "release": "node tools/release.mjs" },
+  "files": ["index.js", "lib", "rules", "tools", "cordis.patch.yml", "README.md", "llms.txt", "llms-full.txt", "CHANGELOG.md", "LICENSE"]
+}
